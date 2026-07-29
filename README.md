@@ -14,7 +14,7 @@ VPN机场｜机场推荐｜高速节点｜Clash订阅｜V2Ray节点｜科学上�
 
 [飞兔云机场官网](https://666.xn--h5qy75o.vip/#/register?code=wZDomyK1)
 
-如果访问不了，可以[点击此处](https://aaa.fwh.is/)查看其他可用机场。
+如果访问不了，可以[点击此处](https://wwaann.com/)查看其他可用机场。
 
 > 新用户注册可查看最新套餐及节点信息。
 
